@@ -1,0 +1,1 @@
+1.1 alpha Bugs Fixed/Features added-----------------------------------Fixed handling of GNO coexistence (in Quit).  Used to push a pointer tothe pointer to the param block; now correctly pushes just the pointerto the param block.  Also, used to pass the QuitGS stack-callparameters backwards.

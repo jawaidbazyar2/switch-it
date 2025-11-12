@@ -1,0 +1,1 @@
+/* *	funcs.h *	Miscellaneous prototyped Switch-It! functions */int DoAlertC(long alertID, ...);void resume(void *context);unsigned userid(void);unsigned toolerror(void);word checkSize(GSString255Ptr);void DoOldSetSysBar(MenuBarRecHndl);void OLDErrorSound(void *);
